@@ -2,6 +2,10 @@
 
 # Laravel Go US Privacy Requests
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-us-privacy-requests?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-us-privacy-requests/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-us-privacy-requests/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-us-privacy-requests/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-us-privacy-requests?style=flat-square)](LICENSE.md)
+
 US state privacy consumer requests for [Laravel for Go](https://go.laravel.com): open a request with the consumer's state, whose law ([laravel-go-us-privacy](https://github.com/jeffersongoncalves/laravel-go-us-privacy)) sets the deadline, its one extension and the appeal window; authenticate the requester, fulfil access and portability (a JSON export on a disk) or deletion (the privacy engine's anonymization) on its own, answer the others by hand, handle appeals of refusals and list overdue requests and appeals (`us-privacy:requests-overdue`). Opt-outs need no authentication: see [laravel-go-us-privacy-opt-out](https://github.com/jeffersongoncalves/laravel-go-us-privacy-opt-out).
 
 Go port of [jeffersongoncalves/laravel-us-privacy-requests](https://github.com/jeffersongoncalves/laravel-us-privacy-requests).
